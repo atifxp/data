@@ -1,0 +1,6 @@
+spring:
+  application:
+    name: interceptor
+
+server:
+  port: 4000

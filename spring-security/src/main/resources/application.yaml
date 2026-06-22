@@ -1,0 +1,24 @@
+spring:
+  application:
+    name: spring-security
+  security:
+    user:
+      name: Atif
+      password: 1234
+
+
+server:
+  port: 8081
+  servlet:
+    session:
+      cookie:
+        same-site: strict
+
+
+jwt:
+  secret:
+    dGhpcyBpcyBhIHZlcnkgbG9uZyBzZWNyZXQga2V5IGZvciBqd3Q=
+  expiration-ms:
+    3600000
+
+

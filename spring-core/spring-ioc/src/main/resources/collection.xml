@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!--DTD -->
+<beans xmlns="http://www.springframework.org/schema/beans"
+       xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+       xsi:schemaLocation="
+        http://www.springframework.org/schema/beans http://www.springframework.org/schema/beans/spring-beans.xsd">
+
+    <bean id="employee" class="org.example.Collection.Employee" >
+        <property name="entry">
+            <list>
+                <value>10</value>
+                <value>20</value>
+                <value>30</value>
+            </list>
+        </property>
+
+        <property name="address">
+            <set>
+                <value>aaaa</value>
+                <value>vvvv</value>
+                <value>ccc</value>
+            </set>
+        </property>
+
+        <property name="courses">
+            <map>
+                <entry key="Physics" value="Expert" />
+                <entry key="Maths" value="Weak" />
+            </map>
+        </property>
+    </bean>
+
+</beans>
+

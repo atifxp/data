@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!--DTD -->
+<beans xmlns="http://www.springframework.org/schema/beans"
+       xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+       xsi:schemaLocation="
+        http://www.springframework.org/schema/beans http://www.springframework.org/schema/beans/spring-beans.xsd">
+
+
+
+    <bean id="laptop" class="org.example.ioc.LaptopUtility"/>
+    <bean id="desktop" class="org.example.ioc.DesktopUtility" primary="true"/>
+
+
+    <bean id="sim1" class="org.example.ioc.Airtel" autowire="byType" lazy-init="true" >
+        <property name="pack" value="4g" />
+    </bean>
+    <bean id="sim2" class="org.example.ioc.Vodafone" autowire="constructor">
+        <constructor-arg value="5g" />
+        <constructor-arg ref="laptop" />
+    </bean>
+
+
+
+
+
+
+
+</beans>
+

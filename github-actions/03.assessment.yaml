@@ -1,0 +1,45 @@
+name: assessment-1
+on: push
+jobs:
+	lint:
+		runs-on: ubuntu-latest
+		steps:
+			- name: clone repo
+			  uses: actions/checkout
+			- name: install dependency
+			  uses: actions/setup-node
+			  with:
+				node-version: 18
+			- name: install dependency
+			  runs: npm ci
+			- name: run lints
+			  runs: npm run lint
+	test:
+		needs: lint
+		runs-on: ubuntu-latest
+		steps:
+			- name: clone repo
+			  uses: actions/checkout
+			- name: install dependency
+			  uses: actions/setup-node
+			  with:
+				node-version: 18
+			- name: install dependency
+			  runs: npm ci
+			- name: run tests
+			  runs: npm run test 
+
+	build:
+		needs: test
+		runs-on: ubuntu-latest
+		steps:
+			- name: clone repo
+			  uses: actions/checkout
+			- name: install dependency
+			  uses: actions/setup-node
+			  with:
+				node-version: 18
+			- name: install dependency
+			  runs: npm ci
+			- name: run build
+			  runs: npm run build 

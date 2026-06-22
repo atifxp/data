@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd" >
+
+<suite name="groupingTests">
+    <test name="groupingTest">
+        <groups>
+            <run>
+<!--                <include name="sanity" />-->
+                <include name="functional"/>
+<!--                <exclude name="functional"/>-->
+            </run>
+        </groups>
+        <classes>
+            <class name="org.example.Grouping.SanityTests"></class>
+            <class name="org.example.Grouping.RegressionTest"></class>
+            <class name="org.example.Grouping.FunctionalTest"></class>
+        </classes>
+    </test>
+</suite>
